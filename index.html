@@ -11,6 +11,8 @@
 <meta property="og:title" content="Jeongmeen Suh (서정민) | Professor of Global Commerce"/>
 <meta property="og:description" content="Professor of Global Commerce at Soongsil University. Trade policy, WTO, digital trade, trade &amp; security, text mining."/>
 <meta property="og:url" content="https://jmsuh.github.io/"/>
+<meta property="og:image" content="https://jmsuh.github.io/profile.jpg"/>
+<meta property="og:image:alt" content="Portrait of Jeongmeen Suh"/>
 <meta property="profile:first_name" content="Jeongmeen"/>
 <meta property="profile:last_name" content="Suh"/>
 <script type="application/ld+json">
@@ -20,6 +22,7 @@
   "name": "Jeongmeen Suh",
   "alternateName": ["서정민", "Jeong-meen Suh", "J. Suh"],
   "url": "https://jmsuh.github.io/",
+  "image": "https://jmsuh.github.io/profile.jpg",
   "jobTitle": "Professor of Global Commerce",
   "worksFor": {
     "@type": "CollegeOrUniversity",
@@ -65,12 +68,15 @@ nav{position:fixed;top:0;width:100%;background:rgba(15,32,68,0.97);backdrop-filt
 .nav-links a{color:rgba(255,255,255,0.8);text-decoration:none;font-size:.85rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;transition:.2s}
 .nav-links a:hover{color:var(--accent)}
 
+.nav-toggle{display:none;background:none;border:none;color:var(--white);font-size:1.5rem;line-height:1;padding:.5rem;cursor:pointer}
+
 /* HERO */
 #hero{min-height:100vh;background:linear-gradient(135deg,var(--navy) 0%,#1a3a6e 60%,#0d1b3e 100%);display:flex;align-items:center;padding:0 5%;position:relative;overflow:hidden}
 #hero::before{content:'';position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
 .hero-inner{position:relative;z-index:1;max-width:1100px;margin:auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;padding-top:60px}
 .hero-text h1{font-family:'Playfair Display',serif;font-size:3.2rem;color:var(--white);line-height:1.2;margin-bottom:.5rem}
 .hero-text h1 span{color:var(--accent)}
+.hero-photo{display:block;width:136px;height:170px;object-fit:cover;border-radius:8px;border:2px solid rgba(200,150,62,0.6);margin-bottom:1.5rem}
 .hero-subtitle{color:rgba(255,255,255,0.75);font-size:1rem;margin-bottom:.3rem}
 .hero-affil{color:rgba(255,255,255,0.55);font-size:.9rem;margin-bottom:1.8rem}
 .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
@@ -111,11 +117,15 @@ section{padding:80px 5%}
 
 /* CV / TIMELINE */
 #cv{background:var(--light)}
+.cv-download{margin:-1.2rem 0 2rem}
+.cv-download a{color:#8a6420;font-size:.9rem;font-weight:600}
 .cv-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
 .cv-block h3{font-size:1rem;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.06em;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:1px solid var(--border)}
 .timeline-item{display:flex;gap:1rem;margin-bottom:1.2rem}
 .tl-year{min-width:100px;font-size:.8rem;color:var(--accent);font-weight:600;padding-top:.2rem}
 .tl-body .tl-title{font-size:.9rem;font-weight:600;color:#1f2937}
+.tl-body .tl-ministry{font-size:.95rem;font-weight:700;color:var(--navy)}
+.tl-body .tl-ministry span{white-space:nowrap}
 .tl-body .tl-sub{font-size:.82rem;color:var(--gray);margin-top:.1rem}
 .fields-list{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
 .field-tag{background:var(--navy);color:var(--white);font-size:.75rem;padding:.3rem .7rem;border-radius:3px}
@@ -135,6 +145,7 @@ section{padding:80px 5%}
 .badge-ssci{background:#dbeafe;color:#1e40af}
 .badge-kci{background:#dcfce7;color:#166534}
 .badge-wp{background:#fef3c7;color:#92400e}
+.badge-book{background:#ede9fe;color:#5b21b6}
 .pub-link{color:var(--accent);font-size:.78rem;text-decoration:none;margin-top:.3rem;display:inline-block}
 .pub-link:hover{text-decoration:underline}
 .hidden{display:none}
@@ -169,6 +180,7 @@ section{padding:80px 5%}
 .form-group select option{background:var(--navy)}
 .submit-btn{width:100%;background:var(--accent);color:var(--white);border:none;padding:.8rem;border-radius:4px;font-size:.95rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s}
 .submit-btn:hover{background:#b8832e}
+.form-note{color:rgba(255,255,255,0.55);font-size:.78rem;margin-top:.8rem;text-align:center}
 
 /* FOOTER */
 footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255,255,0.3);font-size:.8rem}
@@ -180,7 +192,11 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
 @media(max-width:768px){
   .hero-inner,.about-grid,.cv-grid,.contact-grid,.proj-grid{grid-template-columns:1fr}
   .hero-text h1{font-size:2.2rem}
-  .nav-links{display:none}
+  .hero-inner{padding-top:100px;padding-bottom:40px;gap:2.5rem}
+  .nav-toggle{display:block}
+  .nav-links{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:var(--navy);border-top:1px solid rgba(255,255,255,0.1);padding:.5rem 5%}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.9rem 0}
 }
 </style>
 </head>
@@ -190,7 +206,8 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
 <nav>
   <div class="nav-inner">
     <a class="nav-logo" href="#hero">Jeongmeen <span>Suh</span></a>
-    <ul class="nav-links">
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
       <li><a href="#cv">CV</a></li>
       <li><a href="#research">Research</a></li>
@@ -204,6 +221,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
 <section id="hero">
   <div class="hero-inner">
     <div class="hero-text fade-in">
+      <img class="hero-photo" src="profile.jpg" width="136" height="170" alt="Portrait of Jeongmeen Suh"/>
       <p style="color:var(--accent);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.12em;margin-bottom:.8rem">Professor of Global Commerce</p>
       <h1>Jeongmeen<br><span>Suh</span> <span style="font-family:serif;font-weight:400;font-size:1.8rem">서정민</span></h1>
       <p class="hero-subtitle">숭실대학교 글로벌통상학과</p>
@@ -217,21 +235,27 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
       </div>
       <div class="hero-btns">
         <a href="#cv" class="btn-primary">View CV</a>
+        <a href="Jeongmeen_Suh_CV.pdf" class="btn-outline" download>CV (PDF)</a>
         <a href="#research" class="btn-outline">Publications</a>
       </div>
       <div class="hero-socials">
-        <a class="social-link" href="https://scholar.google.com/citations?user=dm5WSg4AAAAJ&amp;hl=en" target="_blank">Google Scholar</a>
+        <a class="social-link" href="https://scholar.google.com/citations?user=dm5WSg4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="social-link" href="https://orcid.org/0000-0002-3704-239X" target="_blank" rel="noopener">ORCID</a>
       </div>
     </div>
     <div class="hero-card fade-in">
       <p class="recent-label">⚡ Recent Updates</p>
       <div class="update-item">
         <p class="year">2026 · Working Paper</p>
-        <p>New working paper "Where Washington Looks and Where It Pushes: The US National Trade Estimate as a Panel, 1986–2026" now available on SSRN <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7325360" target="_blank">[link]</a></p>
+        <p>New working paper "Reversal without Restoration: Evidence from Japan's Export Controls on Korea" now available on SSRN <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7639999" target="_blank" rel="noopener">[link]</a></p>
+      </div>
+      <div class="update-item">
+        <p class="year">2026 · Working Paper</p>
+        <p>New working paper "Where Washington Looks and Where It Pushes: The US National Trade Estimate as a Panel, 1986–2026" now available on SSRN <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7325360" target="_blank" rel="noopener">[link]</a></p>
       </div>
       <div class="update-item">
         <p class="year">2026 · Position</p>
-        <p>After serving as President of KOSTI (August 2024 – July 2026), returned to Soongsil University as Professor of Global Commerce in July 2026</p>
+        <p>After serving as President of KOSTI (2024–2026), returned to Soongsil University as Professor of Global Commerce</p>
       </div>
     </div>
   </div>
@@ -244,8 +268,9 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
     <h2 class="section-title"><span>Who I Am</span></h2>
     <div class="about-grid fade-in">
       <div>
-        <p class="about-bio">I am a Professor of Global Commerce at <strong>Soongsil University</strong>, Seoul. From August 2024 until July 2026, I served as <strong>President of the Korea Security Agency of Trade and Industry (KOSTI)</strong> while on leave from the university, and in July 2026 I returned to my faculty position. Previously, I served as head of the WTO team at KIEP and as an <strong>Assistant Secretary in the Office of the President of the Republic of Korea</strong>, where I was responsible for trade policy.</p>
+        <p class="about-bio">I am a Professor of Global Commerce at <strong>Soongsil University</strong>, Seoul. From 2024 to 2026, I served as <strong>President of the Korea Security Agency of Trade and Industry (KOSTI)</strong> while on leave from the university, and in 2026 I returned to my faculty position. Previously, I served as head of the WTO team at KIEP and as an <strong>Assistant Secretary in the Office of the President of the Republic of Korea</strong>, where I was responsible for trade policy.</p>
         <p class="about-bio">My research lies at the intersection of <strong>international economics and trade policy</strong>. I am particularly interested in applying quantitative and text-mining methods to analyze trade-related international agreements, with recent work focusing on WTO documents, digital trade regulation, trade &amp; security, and the history of Korean trade policy.</p>
+        <p class="about-bio">Alongside my academic work, I have advised the Korean government on <strong>supply chains, trade strategy, finance, and health</strong> as a member of expert committees, advisory groups and task forces.</p>
         <p class="about-bio">Email: <a href="mailto:jsuh@ssu.ac.kr" style="color:var(--accent)">jsuh at ssu.ac.kr</a></p>
       </div>
       <div>
@@ -276,7 +301,8 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
 <section id="cv">
   <div class="section-inner">
     <p class="section-label">Curriculum Vitae</p>
-    <h2 class="section-title"><span>Education &amp; Employment</span></h2>
+    <h2 class="section-title"><span>Education, Employment &amp; Service</span></h2>
+    <p class="cv-download"><a href="Jeongmeen_Suh_CV.pdf" download>↓ Download full CV (PDF)</a></p>
     <div class="cv-grid fade-in">
       <div>
         <div class="cv-block">
@@ -294,21 +320,36 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
             <div class="tl-body"><div class="tl-title">B.A. in Sociology</div><div class="tl-sub">Korea University</div></div>
           </div>
         </div>
+        <div class="cv-block" style="margin-top:2.5rem">
+          <h3>🏛️ Policy Advisory &amp; Public Service</h3>
+          <div class="timeline-item">
+            <div class="tl-year">MOFE</div>
+            <div class="tl-body"><div class="tl-title tl-ministry">Ministry of Finance and Economy <span>재정경제부</span></div><div class="tl-sub">Private-Sector Expert Member, Supply Chain Expert Committee</div><div class="tl-sub">공급망 전문위원회 민간전문위원</div></div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-year">MOTIR</div>
+            <div class="tl-body"><div class="tl-title tl-ministry">Ministry of Trade, Industry and Resources <span>산업통상부</span></div><div class="tl-sub">Member, Trade Strategy Forum</div><div class="tl-sub">통상전략포럼 위원</div></div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-year">FSC</div>
+            <div class="tl-body"><div class="tl-title tl-ministry">Financial Services Commission <span>금융위원회</span></div><div class="tl-sub">Member, Financial Trade Task Force</div><div class="tl-sub">금융통상TF 위원</div></div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-year">MOHW</div>
+            <div class="tl-body"><div class="tl-title tl-ministry">Ministry of Health and Welfare <span>보건복지부</span></div><div class="tl-sub">Member, Healthcare Trade Advisory Group</div><div class="tl-sub">보건의료 통상자문단 위원</div></div>
+          </div>
+        </div>
       </div>
       <div>
         <div class="cv-block">
           <h3>💼 Employment</h3>
           <div class="timeline-item">
-            <div class="tl-year">2026.7–</div>
-            <div class="tl-body"><div class="tl-title">Professor</div><div class="tl-sub">Dept. of Global Commerce, Soongsil University</div></div>
-          </div>
-          <div class="timeline-item">
-            <div class="tl-year">2024.8–2026.7</div>
-            <div class="tl-body"><div class="tl-title">President, KOSTI</div><div class="tl-sub">Korea Security Agency of Trade and Industry</div></div>
-          </div>
-          <div class="timeline-item">
             <div class="tl-year">2024–</div>
-            <div class="tl-body"><div class="tl-title">Professor</div><div class="tl-sub">Dept. of Global Commerce, Soongsil University</div></div>
+            <div class="tl-body"><div class="tl-title">Professor</div><div class="tl-sub">Dept. of Global Commerce, Soongsil University<br>(on leave 2024–26)</div></div>
+          </div>
+          <div class="timeline-item">
+            <div class="tl-year">2024–26</div>
+            <div class="tl-body"><div class="tl-title">President, KOSTI</div><div class="tl-sub">Korea Security Agency of Trade and Industry</div></div>
           </div>
           <div class="timeline-item">
             <div class="tl-year">2023–24</div>
@@ -324,7 +365,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
           </div>
           <div class="timeline-item">
             <div class="tl-year">2014–18</div>
-            <div class="tl-body"><div class="tl-title">Assistant Professor</div><div class="tl-sub">Dept. of Global Commerce, Soongsil University</div></div>
+            <div class="tl-body"><div class="tl-title">Assistant Professor</div><div class="tl-sub">Dept. of Global Commerce, Soongsil University<br>(on leave 2015–16)</div></div>
           </div>
 	<div class="timeline-item">
             <div class="tl-year">2009–14</div>
@@ -346,6 +387,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
       <button class="filter-btn" onclick="filterPubs('ssci',this)">SSCI/SCI</button>
       <button class="filter-btn" onclick="filterPubs('kci',this)">KCI</button>
       <button class="filter-btn" onclick="filterPubs('wp',this)">Working Papers</button>
+      <button class="filter-btn" onclick="filterPubs('book',this)">Books</button>
     </div>
     <ul class="pub-list fade-in" id="pubList">
       <li class="pub-item" data-year="2025" data-type="ssci">
@@ -353,23 +395,23 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Shifting Dynamics in WTO Ministerial Statements: A Textual Analysis of Member Engagement, 1996–2024"</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>World Trade Review</em>, 2025</div>
-          <a class="pub-link" href="https://www.cambridge.org/core/journals/world-trade-review/article/abs/shifting-dynamics-in-wto-ministerial-statements-a-textual-analysis-of-member-engagement-19962024/A8D1AD303F593F70A39687651024DCCC" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://www.cambridge.org/core/journals/world-trade-review/article/abs/shifting-dynamics-in-wto-ministerial-statements-a-textual-analysis-of-member-engagement-19962024/A8D1AD303F593F70A39687651024DCCC" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2023" data-type="ssci">
         <span class="pub-num">S2</span>
         <div class="pub-content">
-          <div class="pub-title">"On the non-discrimination principle in digital trade" (w. J.Lee &amp; J.Roh)</div>
+          <div class="pub-title">"On the Non-Discrimination Principles in Digital Trade" (w. J.Lee &amp; J.Roh)</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>World Trade Review</em>, 2023</div>
-          <a class="pub-link" href="https://www.cambridge.org/core/journals/world-trade-review/article/on-the-nondiscrimination-principles-in-digital-trade/0788EC898772EF8DEEBE2C3BD99225B0" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://www.cambridge.org/core/journals/world-trade-review/article/on-the-nondiscrimination-principles-in-digital-trade/0788EC898772EF8DEEBE2C3BD99225B0" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2023" data-type="ssci">
         <span class="pub-num">S3</span>
         <div class="pub-content">
           <div class="pub-title">"The effects of digital trade policies on digital trade" (w. J.Roh)</div>
-          <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>World Economy</em>, 2023</div>
-          <a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1111/twec.13407" target="_blank">→ View Paper</a>
+          <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>The World Economy</em>, 2023</div>
+          <a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1111/twec.13407" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2022" data-type="ssci">
@@ -377,7 +419,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Carbon border adjustment: A unilateral solution to the multilateral problem?"</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>International Environmental Agreements</em>, 2022</div>
-          <a class="pub-link" href="https://link.springer.com/article/10.1007/s10784-022-09578-3" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://link.springer.com/article/10.1007/s10784-022-09578-3" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2022" data-type="ssci">
@@ -385,7 +427,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Information Technology and Spatial Reorganization of Firms" (w. Y.Kang)</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>Journal of Economics &amp; Management Strategy</em>, 2022</div>
-          <a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1111/jems.12472" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://onlinelibrary.wiley.com/doi/10.1111/jems.12472" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2021" data-type="ssci">
@@ -393,7 +435,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Profit-Sharing Rule for Networked Microgrids based on Myerson Value in Cooperative Game" (w. S.G. Yoon)</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SCI</span><em>IEEE Access</em>, 9, 2021</div>
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/9311637" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/9311637" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2020" data-type="ssci">
@@ -401,7 +443,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Maximizing Solar PV Dissemination under Differential Subsidy Policy" (w. S.G. Yoon)</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SCI-E</span><em>Energies</em>, 13(11), 2020</div>
-          <a class="pub-link" href="https://www.mdpi.com/1996-1073/13/11/2763" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://www.mdpi.com/1996-1073/13/11/2763" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2019" data-type="ssci">
@@ -409,7 +451,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Economics of Open Source: A Dynamic Approach" (w. M. Yilmaz)</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>Dynamic Games and Applications</em>, 9(1), 2019</div>
-          <a class="pub-link" href="https://link.springer.com/article/10.1007/s13235-018-0247-9" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://link.springer.com/article/10.1007/s13235-018-0247-9" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2017" data-type="ssci">
@@ -417,7 +459,6 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Roles of Flexible Mechanisms in International Environmental Agreements" (w. M. Cho)</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>Korean Economic Review</em>, 33(2), 2017</div>
-          <a class="pub-link" href="http://www.kea.ne.kr/publication/ker/article/read?id=2223" target="_blank">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2016" data-type="ssci">
@@ -430,23 +471,25 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
       <li class="pub-item" data-year="2016" data-type="ssci">
         <span class="pub-num">S11</span>
         <div class="pub-content">
-          <div class="pub-title">"Preventing Systematic Circumvention of the SCM Agreement" (w. H.Jung)</div>
-          <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>World Trade Review</em>, 15(1), 2016</div>
-          <a class="pub-link" href="http://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=10151932" target="_blank">→ View Paper</a>
+          <div class="pub-title">"Preventing Systematic Circumvention of the SCM Agreement: Beyond the Mandatory/Discretionary Distinction" (w. H.Jung)</div>
+          <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>World Trade Review</em>, 15(3), 2016</div>
+          <a class="pub-link" href="https://doi.org/10.1017/S1474745615000774" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2015" data-type="ssci">
         <span class="pub-num">S12</span>
         <div class="pub-content">
-          <div class="pub-title">"What Determines Small Champion's Export Performance?: Evidence from Korea firm-level data" (w. Y.G.Kim)</div>
+          <div class="pub-title">"What Determines Small Champions' Export Performance? Evidence from Korea Firm-Level Data" (w. Y.G.Kim)</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>Asian Economic Papers</em>, 14(2), 2015</div>
+          <a class="pub-link" href="https://doi.org/10.1162/ASEP_a_00356" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2014" data-type="ssci">
         <span class="pub-num">S13</span>
         <div class="pub-content">
-          <div class="pub-title">"Joining Pre-existing International Production Networks" (w. J.D. Kim)</div>
+          <div class="pub-title">"Joining Pre-existing International Production Networks: Implications for India's Economic Integration with East Asia" (w. J.D. Kim)</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>Asian Economic Papers</em>, 13(2), 2014</div>
+          <a class="pub-link" href="https://doi.org/10.1162/ASEP_a_00285" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2012" data-type="ssci">
@@ -454,6 +497,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"A Theory of Optimal Quality Reports with Inertia"</div>
           <div class="pub-meta"><span class="pub-badge badge-ssci">SSCI</span><em>The BE Journal of Economic Analysis &amp; Policy</em>, 12(1), 2012</div>
+          <a class="pub-link" href="https://doi.org/10.1515/1935-1682.2434" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <!-- KCI -->
@@ -462,7 +506,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"A Study on the Reliability of HS Code Concordances for Export Control Lists: Evidence from a Korea–EU Comparison"</div>
           <div class="pub-meta"><span class="pub-badge badge-kci">KCI</span><em>Journal of International Trade and Industry Studies</em>, 31(3), 2026</div>
-          <a class="pub-link" href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003393770" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003393770" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2024" data-type="kci">
@@ -470,7 +514,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Evolving Agendas in APEC Ministerial Meetings: Tracing the Changing Focus of Economic Cooperation in Asia-Pacific Region"</div>
           <div class="pub-meta"><span class="pub-badge badge-kci">KCI</span><em>Journal of APEC Studies</em>, 16(2), 2024</div>
-          <a class="pub-link" href="https://doi.org/10.52595/jas.16.2.1" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://doi.org/10.52595/jas.16.2.1" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2023" data-type="kci">
@@ -478,6 +522,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"The Ebb and Flow of Regional Integration Vision in Asia-Pacific: From A Lens of Leaders' Declarations over 30 Years"</div>
           <div class="pub-meta"><span class="pub-badge badge-kci">KCI</span><em>East Asian Economic Review</em>, 27(4), 2023</div>
+          <a class="pub-link" href="https://doi.org/10.11644/KIEP.EAER.2023.27.4.426" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2023" data-type="kci">
@@ -492,7 +537,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Using and validating mirror trade statistics of North Korea: A case for renewable energy power generation estimation"</div>
           <div class="pub-meta"><span class="pub-badge badge-kci">KCI</span><em>Journal of International Trade and Industry Studies</em>, 27(2), 2022</div>
-          <a class="pub-link" href="https://doi.org/10.23030/katis.2022.27.2.003" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://doi.org/10.23030/katis.2022.27.2.003" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2021" data-type="kci">
@@ -500,7 +545,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Current Status and Issues in Digital Trade Agreements: Focusing on Cross-border Data Flows and Data Protection" (w. J.Lee &amp; J.Roh)</div>
           <div class="pub-meta"><span class="pub-badge badge-kci">KCI</span><em>Korea Trade Review</em>, 46(3), 2021</div>
-          <a class="pub-link" href="https://doi.org/10.22659/KTRA.2021.46.3.99" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://doi.org/10.22659/KTRA.2021.46.3.99" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2021" data-type="kci">
@@ -508,7 +553,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Classifying Trade Rules on e-Commerce in Korea's FTA" (w. J.Roh)</div>
           <div class="pub-meta"><span class="pub-badge badge-kci">KCI</span><em>International Commerce and Information Review</em>, 23(1), 2021</div>
-          <a class="pub-link" href="https://doi.org/10.15798/kaici.2021.23.1.203" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://doi.org/10.15798/kaici.2021.23.1.203" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2019" data-type="kci">
@@ -516,7 +561,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"Comparative Analysis of Korea's RTA using Text Mining" (w. Y.Han &amp; J.Kim)</div>
           <div class="pub-meta"><span class="pub-badge badge-kci">KCI</span><em>Korean Journal of International Economic Law</em>, 17(3), 2019</div>
-          <a class="pub-link" href="https://doi.org/10.46271/KJIEL.2019.11.17.3.31" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://doi.org/10.46271/KJIEL.2019.11.17.3.31" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2017" data-type="kci">
@@ -531,7 +576,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"An Application of Terms of Trade Theory to Sectoral Plurilateral Trade Agreement"</div>
           <div class="pub-meta"><span class="pub-badge badge-kci">KCI</span><em>국제경제연구</em>, 23(3), 2017</div>
-          <a class="pub-link" href="https://doi.org/10.17298/kky.2017.23.3.001" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://doi.org/10.17298/kky.2017.23.3.001" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2017" data-type="kci">
@@ -539,7 +584,7 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="pub-content">
           <div class="pub-title">"A Study on Critical Mass Approach in Multilateral Trading System"</div>
           <div class="pub-meta"><span class="pub-badge badge-kci">KCI</span><em>Korean Journal of International Economic Law</em>, 15(2), 2017</div>
-          <a class="pub-link" href="https://doi.org/10.46271/KJIEL.2017.07.15.2.119" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://doi.org/10.46271/KJIEL.2017.07.15.2.119" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2017" data-type="kci">
@@ -560,17 +605,33 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
       <li class="pub-item" data-year="2026" data-type="wp">
         <span class="pub-num">W1</span>
         <div class="pub-content">
+          <div class="pub-title">"Reversal without Restoration: Evidence from Japan's Export Controls on Korea"</div>
+          <div class="pub-meta"><span class="pub-badge badge-wp">Working Paper</span><em>SSRN</em>, 2026</div>
+          <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7639999" target="_blank" rel="noopener">→ View Paper</a>
+        </div>
+      </li>
+      <li class="pub-item" data-year="2026" data-type="wp">
+        <span class="pub-num">W2</span>
+        <div class="pub-content">
           <div class="pub-title">"Where Washington Looks and Where It Pushes: The US National Trade Estimate as a Panel, 1986–2026"</div>
           <div class="pub-meta"><span class="pub-badge badge-wp">Working Paper</span><em>SSRN</em>, 2026</div>
-          <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7325360" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7325360" target="_blank" rel="noopener">→ View Paper</a>
         </div>
       </li>
       <li class="pub-item" data-year="2020" data-type="wp">
-        <span class="pub-num">W2</span>
+        <span class="pub-num">W3</span>
         <div class="pub-content">
           <div class="pub-title">"Measuring Convergences and Divergences in APEC RTAs/FTAs: a text-mining approach"</div>
           <div class="pub-meta"><span class="pub-badge badge-wp">Working Paper</span><em>KIEP APEC Study Series</em>, 20-02</div>
-          <a class="pub-link" href="http://www.kiep.go.kr/sub/view.do?bbsId=search_report&nttId=210252" target="_blank">→ View Paper</a>
+          <a class="pub-link" href="https://doi.org/10.2139/ssrn.3814672" target="_blank" rel="noopener">→ View Paper</a>
+        </div>
+      </li>
+      <!-- BOOK -->
+      <li class="pub-item" data-year="2023" data-type="book">
+        <span class="pub-num">B1</span>
+        <div class="pub-content">
+          <div class="pub-title">A Brief History of Korean Trade Policy</div>
+          <div class="pub-meta"><span class="pub-badge badge-book">Book</span>2023</div>
         </div>
       </li>
     </ul>
@@ -631,24 +692,25 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
         <div class="contact-detail">
           <span class="contact-icon">🔗</span>
           <div class="contact-text"><strong>Links</strong>
-            <a href="https://scholar.google.com/citations?user=dm5WSg4AAAAJ&amp;hl=en" target="_blank" style="color:var(--accent)">Google Scholar</a> ·
-            <a href="https://gtrade.ssu.ac.kr/" target="_blank" style="color:var(--accent)">Dept. Website</a>
+            <a href="https://scholar.google.com/citations?user=dm5WSg4AAAAJ&amp;hl=en" target="_blank" rel="noopener" style="color:var(--accent)">Google Scholar</a> ·
+            <a href="https://orcid.org/0000-0002-3704-239X" target="_blank" rel="noopener" style="color:var(--accent)">ORCID</a> ·
+            <a href="https://gtrade.ssu.ac.kr/" target="_blank" rel="noopener" style="color:var(--accent)">Dept. Website</a>
           </div>
         </div>
       </div>
       <div>
-        <div class="contact-form">
+        <form class="contact-form" id="contactForm">
           <div class="form-group">
-            <label>Name</label>
-            <input type="text" placeholder="Your name"/>
+            <label for="cfName">Name</label>
+            <input id="cfName" type="text" required placeholder="Your name"/>
           </div>
           <div class="form-group">
-            <label>Email</label>
-            <input type="email" placeholder="your@email.com"/>
+            <label for="cfEmail">Email</label>
+            <input id="cfEmail" type="email" required placeholder="your@email.com"/>
           </div>
           <div class="form-group">
-            <label>Subject</label>
-            <select>
+            <label for="cfSubject">Subject</label>
+            <select id="cfSubject">
               <option>Research Inquiry</option>
               <option>Graduate Program</option>
               <option>Collaboration</option>
@@ -657,11 +719,12 @@ footer{background:#080f1f;padding:1.5rem 5%;text-align:center;color:rgba(255,255
             </select>
           </div>
           <div class="form-group">
-            <label>Message</label>
-            <textarea placeholder="Your message..."></textarea>
+            <label for="cfMessage">Message</label>
+            <textarea id="cfMessage" required placeholder="Your message..."></textarea>
           </div>
-          <button class="submit-btn">Send Message</button>
-        </div>
+          <button class="submit-btn" type="submit">Send Message</button>
+          <p class="form-note">Opens your email app with this message addressed to jsuh@ssu.ac.kr.</p>
+        </form>
       </div>
     </div>
   </div>
@@ -691,10 +754,31 @@ function filterPubs(type, btn){
 }
 filterPubs('all', document.querySelector('.filter-btn.active'));
 
+// Mobile menu
+const navToggle = document.querySelector('.nav-toggle');
+const navLinks = document.getElementById('navLinks');
+function setMenu(open){
+  navLinks.classList.toggle('open', open);
+  navToggle.setAttribute('aria-expanded', open);
+}
+navToggle.addEventListener('click', ()=>setMenu(!navLinks.classList.contains('open')));
+navLinks.addEventListener('click', ()=>setMenu(false));
+
+// Contact form: compose an email in the visitor's mail app
+function contactMailto(){
+  const val = id=>document.getElementById(id).value.trim();
+  const body = `${val('cfMessage')}\n\n${val('cfName')}\n${val('cfEmail')}`;
+  return `mailto:jsuh@ssu.ac.kr?subject=${encodeURIComponent(`[${val('cfSubject')}] from ${val('cfName')}`)}&body=${encodeURIComponent(body)}`;
+}
+document.getElementById('contactForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  window.location.href = contactMailto();
+});
+
 // Scroll fade-in
 const obs = new IntersectionObserver(entries=>{
   entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
-},{threshold:0.1});
+});
 document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
 </script>
 </body>
